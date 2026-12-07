@@ -167,12 +167,6 @@ class GildedRoseTest extends TestCase
         );
     }
 
-    public function testConjuredItemCurrentlyDegradesLikeANormalItem(): void
-    {
-        $this->assertItemState($this->updateOnce('Conjured Mana Cake', 10, 20), 9, 19);
-        $this->assertItemState($this->updateOnce('Conjured Mana Cake', 0, 20), -1, 18);
-    }
-
     public function testEachItemOfTheInventoryIsUpdatedIndependently(): void
     {
         $items = [

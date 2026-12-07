@@ -10,11 +10,6 @@ use PHPUnit\Framework\TestCase;
 
 class ConjuredFeatureTest extends TestCase
 {
-    protected function setUp(): void
-    {
-        $this->markTestSkipped('Conjured behavior is introduced in Phase 5.');
-    }
-
     public function testConjuredItemLosesTwoQualityPerDay(): void
     {
         $item = new Item('Conjured Mana Cake', 10, 20);
